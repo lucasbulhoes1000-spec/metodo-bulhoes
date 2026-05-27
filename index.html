@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Método Bulhões — Domine as Lentes em Resina com Apenas 2 Resinas</title>
+  <meta name="description" content="Domine as Lentes em Resina com extrema naturalidade utilizando apenas 2 tonalidades de resinas. Método simples e prático para lucrar mais de 50k por mês.">
+
+  <!-- Critical CSS inline for fast first paint -->
+  <style>
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+    body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;font-size:16px;line-height:1.65;color:#4A4039;background:#EFEFED;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    .container{width:100%;max-width:600px;margin:0 auto;padding:0 20px}
+    .top-badge{background:#A18B6C;color:#FAFAF8;text-align:center;padding:10px 20px;font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+    .header{padding:24px 0;text-align:center;background:#FAFAF8;border-bottom:1px solid rgba(161,139,108,.25)}
+    .header .logo{width:90px;height:90px;margin:0 auto}
+    .timer-bar{background:#FAFAF8;border-bottom:1px solid rgba(161,139,108,.25);padding:12px 20px;text-align:center;position:sticky;top:0;z-index:90}
+    .timer-bar p{font-size:.78rem;color:#7A7068;margin-bottom:4px;letter-spacing:.06em;text-transform:uppercase}
+    .timer-digits{display:inline-flex;gap:6px;align-items:center}
+    .timer-block{background:#EFEFED;border:1px solid rgba(161,139,108,.25);border-radius:6px;padding:4px 10px;min-width:40px;text-align:center}
+    .timer-block span{font-weight:700;font-size:1.1rem;color:#A18B6C;letter-spacing:.05em}
+    .timer-separator{color:#9A918A;font-weight:700;font-size:1.1rem}
+    .hero{text-align:center;padding:80px 0 64px;background:#FAFAF8;position:relative}
+    h1{font-size:clamp(1.6rem,5.5vw,2.2rem);letter-spacing:-.01em;line-height:1.25;color:#2C2520;font-weight:700}
+    .cta-btn{display:inline-block;background:#A18B6C;color:#FAFAF8;font-size:.92rem;font-weight:600;letter-spacing:.04em;padding:16px 36px;border:none;border-radius:12px;cursor:pointer;text-align:center;width:100%;max-width:420px;box-shadow:0 4px 16px rgba(161,139,108,.25);text-decoration:none}
+    img{max-width:100%;height:auto;display:block}
+    .popup-overlay{position:fixed;inset:0;background:rgba(44,37,32,.75);z-index:1000;display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;visibility:hidden;transition:opacity .3s,visibility .3s}
+    .popup-overlay.active{opacity:1;visibility:visible}
+  </style>
+
+  <!-- Non-critical CSS -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Flow config -->
+  <script src="flow.js" defer></script>
+  <!-- App engine -->
+  <script src="app.js" defer></script>
+</head>
+<body>
+
+  <!-- ═══ TOP BADGE ═══ -->
+  <div class="top-badge" role="banner">
+    +200 dentistas já transformaram seus resultados
+  </div>
+
+  <!-- ═══ TIMER BAR ═══ -->
+  <div class="timer-bar" role="status" aria-live="polite">
+    <p>Condição especial expira em</p>
+    <div class="timer-digits" id="timer">
+      <div class="timer-block"><span class="timer-h">00</span></div>
+      <span class="timer-separator">:</span>
+      <div class="timer-block"><span class="timer-m">15</span></div>
+      <span class="timer-separator">:</span>
+      <div class="timer-block"><span class="timer-s">00</span></div>
+    </div>
+  </div>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="container">
+      <h1>Domine as Lentes em Resina com Extrema Naturalidade Utilizando Apenas 2 Tonalidades de Resinas</h1>
+      <p>Um método simples e prático para se tornar referência e lucrar mais de 50k por mês, mesmo que esteja começando agora.</p>
+
+      <!-- ═══ VSL — Cole seu vídeo aqui ═══ -->
+      <div class="vsl-wrapper">
+        <!-- OPÇÃO 1: Vimeo (recomendado) — troque o SRC pelo embed do seu vídeo -->
+        <!-- <iframe src="https://player.vimeo.com/video/SEU_ID_AQUI" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe> -->
+
+        <!-- OPÇÃO 2: YouTube — troque o SRC pelo embed do seu vídeo -->
+        <!-- <iframe src="https://www.youtube.com/embed/SEU_ID_AQUI" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe> -->
+
+        <!-- OPÇÃO 3: Pandavideo / outro player — cole o embed completo aqui -->
+
+        <!-- Placeholder visual (remova quando inserir o vídeo real) -->
+        <div class="vsl-placeholder">
+          <span class="vsl-play">▶</span>
+          <p>Insira sua VSL aqui<br><small>Descomente uma das opções de iframe acima e cole o link do seu vídeo</small></p>
+        </div>
+      </div>
+
+      <button class="cta-btn" data-open-popup aria-label="Quero dominar o Método Bulhões — abrir formulário de inscrição">
+        Quero Dominar o Método Bulhões
+      </button>
+      <span class="cta-micro">Vagas limitadas · Garantia de 7 dias</span>
+    </div>
+  </section>
+
+  <!-- ═══ DOR / PROBLEMA ═══ -->
+  <section class="pain-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>Você Se Identifica com Alguma Dessas Situações?</h2>
+      <ul class="pain-list">
+        <li>Já fez cursos de lentes em resina, mas na hora de atender o paciente a insegurança trava tudo</li>
+        <li>Usa 5, 6, 7 resinas diferentes e ainda assim o resultado não fica natural</li>
+        <li>Depende de moldagem e guia de silicone — e quando dá errado, perde tempo e material</li>
+        <li>Não consegue cobrar o que seu trabalho vale porque não confia no resultado final</li>
+        <li>Vê colegas postando casos incríveis no Instagram enquanto você nem sabe por onde começar</li>
+        <li>Trabalha o dia inteiro em clínica popular e no final do mês mal sobra dinheiro</li>
+      </ul>
+      <p class="pain-closer">Se você marcou pelo menos uma, o Método Bulhões foi criado exatamente para você.</p>
+    </div>
+  </section>
+
+  <!-- ═══ MECANISMO ÚNICO ═══ -->
+  <section class="mechanism-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>Por Que o Método Bulhões Funciona Quando Outros Cursos Falharam</h2>
+      <p>A maioria dos cursos ensina técnicas complexas com muitas resinas, moldagens e guias palatinas. O Método Bulhões simplifica tudo:</p>
+
+      <div class="pillar-cards">
+        <div class="pillar-card">
+          <div class="pillar-icon">🎯</div>
+          <h3>Apenas 2 Resinas</h3>
+          <p>Estratificação simplificada com apenas duas tonalidades. Menos material, menos confusão, mais previsibilidade e naturalidade no resultado final.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">✋</div>
+          <h3>Sem Moldagem, Sem Guia de Silicone</h3>
+          <p>Protocolo completo de construção da concha palatina direto em boca. Mais agilidade na cadeira clínica, sem depender de etapas que complicam.</p>
+        </div>
+        <div class="pillar-card">
+          <div class="pillar-icon">✏️</div>
+          <h3>Técnica Exclusiva de Marcação com Lápis</h3>
+          <p>Controle preciso de inclinação vestibular, volume, simetria e harmonia do sorriso. Uma guia visual simples que elimina o achismo.</p>
+        </div>
+      </div>
+
+      <div style="text-align:center">
+        <button class="cta-btn" data-open-popup>Quero Aprender o Método Bulhões</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AUTORIDADE ═══ -->
+  <section class="authority-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>Quem é o Dr. Bulhões?</h2>
+      <div class="authority-text">
+        <p>Especialista em lentes de resina com técnica própria que já formou mais de 200 dentistas em todo o Brasil.</p>
+        <p>Criador do Método Bulhões de Estratificação Simplificada — a técnica que prova que você não precisa de dezenas de resinas, moldagens complexas ou guias caras para entregar sorrisos com naturalidade e sofisticação.</p>
+        <p>Cada decisão clínica é ensinada com o raciocínio por trás. Não é uma sequência decorada — é um método que você entende, adapta e domina.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTEÚDO / MÓDULOS ═══ -->
+  <section class="content-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>O Que Você Vai Dominar na Comunidade</h2>
+
+      <div class="module-card">
+        <h3>Casos Clínicos Completos</h3>
+        <ul>
+          <li>Casos filmados em tempo real, do início ao fim, dente por dente</li>
+          <li>Diastemas, dentes escurecidos, conoides, desproporcionais</li>
+          <li>Fechamento completo do sorriso (15 ao 25)</li>
+          <li>Lentes inferiores, sobre coroa de porcelana e sobre implantes</li>
+        </ul>
+      </div>
+
+      <div class="module-card">
+        <h3>Estratificação Simplificada</h3>
+        <ul>
+          <li>Método Bulhões: lentes com apenas 2 resinas sem perder naturalidade</li>
+          <li>Estratificação tradicional e simplificada em aulas teóricas, manequim e pacientes reais</li>
+          <li>Protocolos exclusivos de execução clínica</li>
+        </ul>
+      </div>
+
+      <div class="module-card">
+        <h3>Técnicas Exclusivas</h3>
+        <ul>
+          <li>Lentes sem moldagem e sem guia de silicone</li>
+          <li>Construção da concha palatina direto em boca</li>
+          <li>Marcação com lápis para inclinação, volume, simetria e harmonia</li>
+          <li>Término cervical em 0 perfeito e curva do sorriso harmônica</li>
+        </ul>
+      </div>
+
+      <div class="module-card">
+        <h3>Anatomia e Estética Avançada</h3>
+        <ul>
+          <li>Translucidez incisal, halo opalescente e mamelos naturais</li>
+          <li>Anatomia aplicada do 15 ao 25: inclinações, ameias, zênites, proporções</li>
+          <li>Domínio de cor com escala Bleach e pigmentos (Ochre, White, Blue, Violet)</li>
+        </ul>
+      </div>
+
+      <div class="module-card">
+        <h3>Oclusão, Acabamento e Polimento</h3>
+        <ul>
+          <li>Quando indicar levante de mordida e como executar table tops</li>
+          <li>Protocolo completo de acabamento com marcação, brocas e verificação oclusal</li>
+          <li>Polimento de alto nível para brilho duradouro e estabilidade de cor</li>
+          <li>Manutenção e reparos sem refazer as lentes</li>
+        </ul>
+      </div>
+
+      <div class="module-card">
+        <h3>Mentoria e Suporte Contínuo</h3>
+        <ul>
+          <li>Mentoria semanal em grupo ao vivo</li>
+          <li>Grupo exclusivo no WhatsApp para networking e dúvidas</li>
+          <li>Suporte online para análise de casos e direcionamento clínico</li>
+          <li>Atualizações constantes com novos casos e técnicas</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ BÔNUS ═══ -->
+  <section class="bonus-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>Bônus Exclusivos Para Quem Entrar Agora</h2>
+
+      <div class="bonus-card">
+        <div class="bonus-icon">📸</div>
+        <div>
+          <h3>Fotografia Profissional para Dentistas</h3>
+          <p>Aprenda a produzir fotos que valorizam seus resultados e fortalecem sua autoridade no Instagram.</p>
+        </div>
+      </div>
+
+      <div class="bonus-card">
+        <div class="bonus-icon">💰</div>
+        <div>
+          <h3>Como Precificar e Fechar Lentes em Resina</h3>
+          <p>Conduza a conversa de cadeira com segurança e aumente sua taxa de fechamento.</p>
+        </div>
+      </div>
+
+      <div class="bonus-card">
+        <div class="bonus-icon">📱</div>
+        <div>
+          <h3>Posicionamento Digital para Dentistas</h3>
+          <p>Estratégias práticas para atrair pacientes qualificados pelas redes sociais.</p>
+        </div>
+      </div>
+
+      <div class="bonus-card">
+        <div class="bonus-icon">🦷</div>
+        <div>
+          <h3>Gengivoplastia Aplicada às Lentes</h3>
+          <p>Entenda como a gengiva influencia diretamente no resultado estético final.</p>
+        </div>
+      </div>
+
+      <div class="bonus-card">
+        <div class="bonus-icon">📋</div>
+        <div>
+          <h3>Avaliação Estratégica de Pacientes</h3>
+          <p>Protocolo de avaliação eficiente que aumenta o fechamento de tratamentos.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ PROVA SOCIAL ═══ -->
+  <section class="proof-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>O Que Nossos Alunos Estão Dizendo</h2>
+
+      <div class="stats-row">
+        <div class="stat-block">
+          <span class="stat-number">200+</span>
+          <span class="stat-label">Dentistas formados</span>
+        </div>
+        <div class="stat-block">
+          <span class="stat-number">50k+</span>
+          <span class="stat-label">Faturamento médio/mês</span>
+        </div>
+        <div class="stat-block">
+          <span class="stat-number">4.9</span>
+          <span class="stat-label">Nota de satisfação</span>
+        </div>
+      </div>
+
+      <!-- DEPOIMENTOS — Substitua pelos prints reais dos alunos -->
+      <div class="testimonial-placeholder">
+        📸 Insira aqui prints de depoimentos reais dos alunos.<br>
+        Substitua este bloco por imagens (ex: &lt;img src="depoimento1.png"&gt;)
+      </div>
+      <div class="testimonial-placeholder">
+        📸 Insira aqui fotos de antes/depois feitas por alunos.<br>
+        Substitua este bloco por imagens dos resultados.
+      </div>
+      <div class="testimonial-placeholder">
+        📸 Insira aqui mais depoimentos ou resultados financeiros.<br>
+        Substitua este bloco conforme necessário.
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ GARANTIA ═══ -->
+  <section class="guarantee-section animate-on-scroll">
+    <div class="container">
+      <div class="guarantee-box">
+        <div class="guarantee-badge">
+          <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" class="guarantee-seal" aria-hidden="true">
+            <defs>
+              <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#CCBCA6"/>
+                <stop offset="50%" style="stop-color:#A18B6C"/>
+                <stop offset="100%" style="stop-color:#8A7559"/>
+              </linearGradient>
+              <linearGradient id="gold-inner" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" style="stop-color:#CCBCA6;stop-opacity:0.3"/>
+                <stop offset="100%" style="stop-color:#A18B6C;stop-opacity:0.1"/>
+              </linearGradient>
+            </defs>
+            <!-- Shield shape -->
+            <path d="M60 8 L108 28 L108 70 C108 100 80 125 60 134 C40 125 12 100 12 70 L12 28 Z" fill="url(#gold-grad)" stroke="none"/>
+            <!-- Inner shield -->
+            <path d="M60 18 L98 35 L98 68 C98 93 75 115 60 123 C45 115 22 93 22 68 L22 35 Z" fill="url(#gold-inner)" stroke="#CCBCA6" stroke-width="1.5"/>
+            <!-- Check mark -->
+            <path d="M42 68 L54 82 L78 55" fill="none" stroke="#FAFAF8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- 7 DIAS text -->
+            <text x="60" y="105" text-anchor="middle" fill="#FAFAF8" font-family="sans-serif" font-size="11" font-weight="700" letter-spacing="1">7 DIAS</text>
+          </svg>
+        </div>
+        <h2>Garantia Incondicional de 7 Dias</h2>
+        <p>Entre na comunidade, assista às aulas, aplique o método. Se nos primeiros 7 dias você sentir que não é para você, basta solicitar o reembolso e devolvemos 100% do seu investimento. Sem perguntas, sem burocracia.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STACK / OFERTA ═══ -->
+  <section class="stack-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>Tudo o Que Você Recebe Ao Entrar Hoje</h2>
+
+      <ul class="stack-list">
+        <li class="stack-item">
+          <span class="stack-item-name">Comunidade Método Bulhões (acesso completo)</span>
+          <span class="stack-item-value">R$ 4.997</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Mentoria semanal em grupo ao vivo</span>
+          <span class="stack-item-value">R$ 2.000</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Suporte e análise de casos</span>
+          <span class="stack-item-value">R$ 1.500</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Bônus: Fotografia Profissional</span>
+          <span class="stack-item-value">R$ 497</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Bônus: Como Precificar e Fechar</span>
+          <span class="stack-item-value">R$ 397</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Bônus: Posicionamento Digital</span>
+          <span class="stack-item-value">R$ 497</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Bônus: Gengivoplastia Aplicada</span>
+          <span class="stack-item-value">R$ 397</span>
+        </li>
+        <li class="stack-item">
+          <span class="stack-item-name">Bônus: Avaliação Estratégica</span>
+          <span class="stack-item-value">R$ 297</span>
+        </li>
+      </ul>
+
+      <div class="stack-total">
+        <span class="stack-total-label">Valor total:</span>
+        <span class="stack-total-value">R$ 10.582</span>
+      </div>
+
+      <p class="stack-persuasion">Se por R$ 10.582 já valeria cada centavo, imagina acessar tudo isso com um desconto exclusivo. Um único caso de lentes já paga seu investimento — e o método fica com você para sempre.</p>
+
+      <div style="text-align:center">
+        <button class="cta-btn" data-open-popup>Quero Entrar na Comunidade Agora</button>
+        <span class="cta-micro">Garantia de 7 dias · Acesso imediato</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ═══ -->
+  <section class="faq-section animate-on-scroll">
+    <div class="container">
+      <div class="divider"></div>
+      <h2>Perguntas Frequentes</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Nunca fiz lentes em resina. Consigo acompanhar?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Sim. O método foi desenhado do básico ao avançado. Vários alunos que nunca tinham feito uma lente realizaram seus primeiros casos com confiança em poucas semanas.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Em quanto tempo consigo aplicar as técnicas?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Depende da sua dedicação, mas muitos alunos já realizam seus primeiros casos em 2 a 3 semanas. Com o suporte e mentoria, você terá segurança desde os primeiros atendimentos.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Quanto posso cobrar por procedimento?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Em média, entre R$ 100 e R$ 700 por dente, dependendo do seu público e posicionamento. À medida que suas habilidades crescem, você pode agregar ainda mais valor.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Realmente funciona com apenas 2 resinas?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Sim. Esse é o diferencial do Método Bulhões. A técnica de estratificação simplificada entrega naturalidade, translucidez e estética com apenas duas tonalidades. Os resultados dos alunos comprovam.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Como funciona a mentoria?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Toda semana temos uma live em grupo onde você pode tirar dúvidas, mostrar casos e receber direcionamento ao vivo. Além disso, o grupo no WhatsApp tem suporte diário.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          E se eu não gostar?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Você tem 7 dias de garantia incondicional. Basta solicitar o reembolso e devolvemos 100% do valor — sem perguntas, sem burocracia.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" aria-expanded="false">
+          Tenho acesso vitalício?
+          <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <div class="faq-answer">
+          <p>Sim. Uma vez dentro da comunidade, seu acesso é permanente, incluindo todas as atualizações e novos casos adicionados.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══ FINAL CTA ═══ -->
+  <section class="final-section">
+    <div class="container">
+      <h2>Não Espere Mais para Transformar Seus Resultados</h2>
+      <p>Cada dia que passa é um dia a menos cobrando o que você realmente vale. Entre agora na comunidade e comece a dominar o método que já transformou a carreira de mais de 200 dentistas.</p>
+      <button class="cta-btn" data-open-popup>Quero Entrar Agora no Método Bulhões</button>
+      <span class="cta-micro">Vagas limitadas · Garantia de 7 dias · Acesso imediato</span>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer">
+    <p>&copy; 2026 Bulhões Odontologia e Estética — Instituto. Todos os direitos reservados.</p>
+    <p>Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho de um produto ou caso não pretende afirmar que todos terão os mesmos resultados.</p>
+    <p><a href="#" id="privacy-link">Política de Privacidade</a> · <a href="#" id="terms-link">Termos de Uso</a></p>
+  </footer>
+
+  <!-- ═══ POPUP DE CAPTURA ═══ -->
+  <div class="popup-overlay" id="popup-overlay" role="dialog" aria-modal="true" aria-label="Formulário de inscrição">
+    <div class="popup" id="popup">
+      <button class="popup-close" aria-label="Fechar formulário">&times;</button>
+
+      <h3>Falta Pouco para Você Dominar o Método</h3>
+      <p class="popup-subtitle">Preencha seus dados para prosseguir ao checkout</p>
+
+      <div class="popup-form" role="form">
+        <!-- Error summary -->
+        <div class="error-summary" role="alert" aria-live="assertive" tabindex="-1"></div>
+
+        <!-- Name -->
+        <div class="field-group">
+          <label for="popup-name">Seu nome completo <span class="required-mark" aria-hidden="true">*</span><span class="sr-only">(obrigatório)</span></label>
+          <input type="text" id="popup-name" name="name" placeholder="Ex: Maria Silva" autocomplete="name" required aria-describedby="error-name" aria-required="true">
+          <span class="field-error" id="error-name" role="alert"></span>
+        </div>
+
+        <!-- Email -->
+        <div class="field-group">
+          <label for="popup-email">Seu melhor e-mail <span class="required-mark" aria-hidden="true">*</span><span class="sr-only">(obrigatório)</span></label>
+          <input type="email" id="popup-email" name="email" placeholder="Ex: maria@email.com" autocomplete="email" required aria-describedby="error-email" aria-required="true">
+          <span class="field-error" id="error-email" role="alert"></span>
+        </div>
+
+        <!-- Phone -->
+        <div class="field-group">
+          <label for="popup-phone">WhatsApp com DDD <span class="required-mark" aria-hidden="true">*</span><span class="sr-only">(obrigatório)</span></label>
+          <input type="tel" id="popup-phone" name="phone" placeholder="Ex: (11) 99999-9999" autocomplete="tel" required aria-describedby="error-phone" aria-required="true">
+          <span class="field-error" id="error-phone" role="alert"></span>
+        </div>
+
+        <!-- Privacy micro-copy -->
+        <p class="popup-privacy">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+          Seus dados estão seguros. Usamos apenas para entrar em contato sobre sua inscrição.
+        </p>
+
+        <!-- Submit -->
+        <button type="submit" class="cta-btn popup-submit" onclick="handleFormSubmit(event)">
+          Quero Fazer Parte do Método Bulhões
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Screen reader only class -->
+  <style>.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}</style>
+
+</body>
+</html>
